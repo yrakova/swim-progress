@@ -5,7 +5,7 @@
     "city": "Томск",
     "sport": "Спортивное плавание"
   },
-  "generatedAt": "2026-10-30",
+  "generatedAt": "2026-12-16",
   "sourceWorkbook": "Ракова_Арина_статистика_плавание.xlsx",
   "results": [
     {
@@ -1237,6 +1237,36 @@
       "rank": "III",
       "sourceType": "Официальный протокол ЦВВС «Звёздный»",
       "sourceUrl": "https://zvezdniy.tomsk.ru/2026102830KS/ResultList_27.pdf"
+    },
+    {
+      "id": 83,
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-17",
+      "city": "Барнаул",
+      "competition": "Межрегиональные соревнования по плаванию «Кубок Сибири», 4 этап",
+      "poolLength": 25,
+      "stroke": "Вольный стиль",
+      "distance": 100,
+      "time": "1:13.65",
+      "timeSeconds": 73.65,
+      "rank": "III",
+      "sourceType": "Официальный протокол ALT-TIMING / СК «Обь»",
+      "sourceUrl": "https://timing.openband.ru/2026/BRN/05/ResultList_13.pdf"
+    },
+    {
+      "id": 84,
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-17",
+      "city": "Барнаул",
+      "competition": "Межрегиональные соревнования по плаванию «Кубок Сибири», 4 этап",
+      "poolLength": 25,
+      "stroke": "Комплексное плавание",
+      "distance": 200,
+      "time": "3:00.00",
+      "timeSeconds": 180,
+      "rank": "III",
+      "sourceType": "Официальный протокол ALT-TIMING / СК «Обь»",
+      "sourceUrl": "https://timing.openband.ru/2026/BRN/05/ResultList_21.pdf"
     }
   ]
 }
